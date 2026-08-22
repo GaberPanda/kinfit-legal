@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KinFit — Documentación Legal y Privacidad</title>
+  <meta name="description" content="Términos de Servicio, Política de Privacidad y Exención de Responsabilidad Médica de KinFit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2A9D8F;
+      --primary-dark: #21867a;
+      --primary-light: rgba(42, 157, 143, 0.12);
+      --bg: #0D1520;
+      --surface: #132030;
+      --surface-card: #1A283C;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --accent-warning: #F59E0B;
+      --accent-danger: #EF4444;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 0;
+    }
+
+    header {
+      background: rgba(13, 21, 32, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      background: var(--primary);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .brand-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: -0.5px;
+    }
+
+    .brand-name span {
+      color: var(--primary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 5rem;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 2rem 0 3rem;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 0.35rem 0.85rem;
+      background: var(--primary-light);
+      border: 1px solid rgba(42, 157, 143, 0.3);
+      border-radius: 20px;
+      color: var(--primary);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 0.75rem;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .legal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .legal-card h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .legal-card h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 1.2em;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+
+    .legal-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin: 1.5rem 0 0.5rem;
+    }
+
+    .legal-card p {
+      color: #CBD5E1;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+      line-height: 1.65;
+    }
+
+    .legal-card ul, .legal-card ol {
+      padding-left: 1.5rem;
+      margin-bottom: 1rem;
+      color: #CBD5E1;
+      font-size: 0.95rem;
+    }
+
+    .legal-card li {
+      margin-bottom: 0.5rem;
+    }
+
+    .alert-box {
+      background: rgba(239, 68, 68, 0.1);
+      border-left: 4px solid var(--accent-danger);
+      padding: 1.1rem 1.25rem;
+      border-radius: 8px;
+      margin: 1.25rem 0;
+    }
+
+    .alert-box strong {
+      color: #FCA5A5;
+      display: block;
+      margin-bottom: 0.25rem;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .alert-box p {
+      color: #FECACA;
+      margin-bottom: 0;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 1.75rem;
+      }
+      .legal-card {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-logo">K</div>
+        <div class="brand-name">Kin<span>Fit</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="#medical-disclaimer">Descargo Médico</a>
+        <a href="#privacy">Privacidad</a>
+        <a href="#terms">Términos de Servicio</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <main>
+    <div class="hero">
+      <div class="hero-badge">DOCUMENTACIÓN LEGAL & COMPLIANCE</div>
+      <h1>Blindaje Legal y Transparencia KinFit</h1>
+      <p>Conoce nuestras políticas de privacidad, términos de suscripción y exención de responsabilidad clínica para una práctica física 100% segura.</p>
+    </div>
+
+    <!-- 1. Medical Disclaimer -->
+    <section id="medical-disclaimer" class="legal-card">
+      <h2>1. Exención de Responsabilidad Médica (Medical Disclaimer)</h2>
+      
+      <div class="alert-box">
+        <strong>IMPORTANTE: KINFIT NO ES UN PROVEEDOR DE ATENCIÓN MÉDICA</strong>
+        <p>KinFit y su asistente virtual impulsado por Inteligencia Artificial ("Coach Genesis") están diseñados exclusivamente con fines informativos, de seguimiento de actividad física y de bienestar general. KinFit no proporciona diagnósticos médicos, tratamientos, curas ni consejos médicos profesionales.</p>
+      </div>
+
+      <p>La funcionalidad de "Triage Biomecánico" y los algoritmos de sobrecarga progresiva se basan en principios generales de la ciencia del ejercicio (como la estabilización espinal de McGill y balance articular de Sahrmann), pero no sustituyen el juicio clínico de un profesional de la salud.</p>
+
+      <ol>
+        <li><strong>Consulta Médica Previa:</strong> Siempre consulte a un médico, fisioterapeuta o proveedor de atención médica calificado antes de comenzar cualquier nuevo programa de ejercicios, especialmente si tiene lesiones preexistentes, afecciones cardiovasculares o dolores articulares.</li>
+        <li><strong>Uso Bajo su Propio Riesgo:</strong> Al utilizar KinFit, usted acepta que participa en las actividades físicas sugeridas bajo su propio y exclusivo riesgo. GaberPanda LLC (entidad desarrolladora y operadora de KinFit) no se hace responsable de ninguna lesión, agravamiento de condiciones médicas, daños o perjuicios directos o indirectos resultantes del uso de la aplicación o de las recomendaciones generadas por la Inteligencia Artificial.</li>
+        <li><strong>Casos de Emergencia:</strong> Si experimenta dolor agudo, mareos, dificultad para respirar o malestar severo mientras hace ejercicio, deténgase inmediatamente y busque atención médica de urgencia.</li>
+      </ol>
+    </section>
+
+    <!-- 2. Privacy Policy -->
+    <section id="privacy" class="legal-card">
+      <h2>2. Política de Privacidad (Privacy Policy)</h2>
+      <p>En <strong>GaberPanda LLC</strong> (en adelante, "la Empresa", desarrolladora del producto <strong>KinFit</strong>), nos tomamos su privacidad en serio. Esta política describe cómo recopilamos, protegemos y manejamos su información clínica y de entrenamiento.</p>
+
+      <h3>2.1. Datos Recopilados</h3>
+      <ul>
+        <li><strong>Datos de Salud y Biometría:</strong> Recopilamos información sobre sus entrenamientos, historial de lesiones (Perfil Médico), pesajes corporales y pesos levantados para personalizar y proteger su experiencia.</li>
+        <li><strong>Datos de la Cuenta:</strong> Si inicia sesión con Google, recopilamos su dirección de correo electrónico, nombre público y un identificador único (UID) para respaldar su información.</li>
+      </ul>
+
+      <h3>2.2. Uso y Almacenamiento de la Información</h3>
+      <p>Sus datos se almacenan prioritariamente de forma local en su dispositivo bajo una arquitectura <em>Offline-First</em> (SQLite / Drift). Si usted crea una cuenta o inicia sesión, se realiza un respaldo seguro y encriptado en Google Cloud (Cloud Firestore). Sus datos son utilizados exclusivamente para:</p>
+      <ul>
+        <li>Alimentar los algoritmos de progresión y auto-regulación por RPE de la aplicación.</li>
+        <li>Permitir que nuestro motor de Inteligencia Artificial ("Coach Genesis") genere recomendaciones de entrenamiento seguras y biomecánicamente adaptadas.</li>
+      </ul>
+
+      <h3>2.3. No Venta de Datos y Seguridad</h3>
+      <p>GaberPanda LLC <strong>NUNCA</strong> vende, alquila ni comparte su historial médico o de entrenamiento con terceros para fines publicitarios o comerciales. Sus interacciones de triaje con la IA son procesadas por las APIs seguras de Google (Gemini) estrictamente para proveerle el servicio clínico en tiempo de ejecución.</p>
+    </section>
+
+    <!-- 3. Terms of Service -->
+    <section id="terms" class="legal-card">
+      <h2>3. Términos de Servicio y Suscripciones (Terms of Service)</h2>
+      <p>Al descargar, instalar o utilizar KinFit, usted acepta y se compromete a cumplir los siguientes términos y condiciones establecidos por GaberPanda LLC:</p>
+
+      <h3>3.1. Suscripciones PRO (Coach Genesis PRO)</h3>
+      <p>KinFit ofrece compras dentro de la aplicación mediante suscripciones auto-renovables mensuales y anuales, procesadas de manera segura a través de RevenueCat y las tiendas oficiales (Google Play Store y Apple App Store).</p>
+      <ul>
+        <li><strong>Renovación Automática:</strong> Las suscripciones se renuevan automáticamente al final de cada período de facturación (mensual o anual) a menos que se cancelen al menos 24 horas antes de la fecha de corte.</li>
+        <li><strong>Cancelación:</strong> Puede gestionar y cancelar su suscripción en cualquier momento desde los ajustes de su cuenta de Google Play o Apple ID. Al cancelar, conservará el acceso a todas las funcionalidades PRO hasta el final del período de facturación pagado.</li>
+        <li><strong>Reembolsos:</strong> Los reembolsos están sujetos a las políticas exclusivas de Google Play Store y Apple App Store. GaberPanda LLC no procesa reembolsos directos.</li>
+      </ul>
+
+      <h3>3.2. Licencia de Uso y Propiedad Intelectual</h3>
+      <p>GaberPanda LLC le otorga una licencia personal, no exclusiva, intransferible y revocable para utilizar KinFit en sus dispositivos personales. Está estrictamente prohibida la ingeniería inversa, descompilación, copia o explotación comercial del algoritmo de Triage Biomecánico, la arquitectura del Firewall Clínico y los prompts de Coach Genesis.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 GaberPanda LLC. Todos los derechos reservados. — KinFit: Entrenamiento de élite sin impacto articular.</p>
+    <p style="margin-top: 0.5rem; font-size: 0.75rem; color: #64748B;">Última actualización: Agosto de 2026</p>
+  </footer>
+
+</body>
+</html>
